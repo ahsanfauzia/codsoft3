@@ -32,7 +32,7 @@ JavaScript (ES6) – Functionality & interactions
 
 Clone the repository:
 
-git clone https://github.com/your-username/calculator.git
+git clone https://github.com/fauziahsan/calculator.git
 
 
 Open index.html in your browser to run the calculator.
